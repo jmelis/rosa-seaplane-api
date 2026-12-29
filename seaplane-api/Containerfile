@@ -37,6 +37,7 @@ ARG VERSION=0.0.1
 ARG RELEASE=1
 
 LABEL name="rosa-seaplane-api" \
+      org.opencontainers.image.title="ROSA Seaplane API" \
       vendor="Red Hat, Inc." \
       version="${VERSION}" \
       release="${RELEASE}" \
